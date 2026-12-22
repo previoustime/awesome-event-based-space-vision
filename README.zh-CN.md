@@ -239,7 +239,7 @@
 - **2025** · [Fully Neuromorphic Star Tracking for Spacecraft Jitter Mitigation](https://doi.org/10.52202/083082-0075) — *IAF Space Communications and Navigation Symposium*
 - **2025** · [High Frequency, High Accuracy Pointing Onboard Nanosats Using Neuromorphic Event Sensing and Piezoelectric Actuation](https://doi.org/10.1007/s40295-025-00483-w) — *The Journal of the Astronautical Sciences*
 - **2025** · [Quantifying Accuracy of an Event-Based Star Tracker via Earth's Rotation](https://openaccess.thecvf.com/content/ICCV2025W/NeVi/html/Melamed_Quantifying_Accuracy_of_an_Event-Based_Star_Tracker_via_Earths_Rotation_ICCVW_2025_paper.html) — *IEEE/CVF International Conference on Computer Vision (ICCV) Workshops — NeVi*
-- **2025** · [事件星敏感器的逆光干扰抑制方法](https://cnki.istiz.org.cn/kcms/detail/detail.aspx?dbcode=CJFD&dbname=CJFD2025&filename=ZGXJ202511004) — *Journal of Chinese Inertial Technology*
+- **2025** · [事件星敏感器的逆光干扰抑制方法](https://www.chndoi.org/Resolution/Handler?doi=10.13695/j.cnki.12-1222/o3.2025.11.004) — *Journal of Chinese Inertial Technology*
 - **2024** · [Neuromorphic star tracking using Monte Carlo localization](https://digitalcommons.usu.edu/smallsat/2024/all2024/133/) — *Small Satellite Conference (SmallSat)*
 - **2023** · [Asynchronous Kalman Filter for Event-Based Star Tracking](https://doi.org/10.1007/978-3-031-25056-9_5) — *European Conference on Computer Vision (ECCV) Workshops*
 - **2023** · [High Frequency, High Accuracy Pointing onboard Nanosats using Neuromorphic Event Sensing and Piezoelectric Actuation](https://doi.org/10.64861/TWKL8004) — *Advanced Maui Optical and Space Surveillance Technologies Conference (AMOS)*
