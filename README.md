@@ -1,4 +1,4 @@
-# Awesome Event-Based Vision for Space Situational Awareness
+# Awesome Event-Based SSA
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Papers 145](https://img.shields.io/badge/Papers-145-007ec6) ![Last search 2026-11-27](https://img.shields.io/badge/Last%20search-2026--11--27-16845b)
 
