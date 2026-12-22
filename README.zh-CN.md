@@ -1,10 +1,10 @@
 # 事件驱动的空间态势感知论文集
 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![论文 145](https://img.shields.io/badge/%E8%AE%BA%E6%96%87-145-007ec6) ![最近补检 2026-11-27](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E8%A1%A5%E6%A3%80-2026--11--27-16845b)
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-收录事件视觉在空间目标感知、状态估计、观测载荷及数据评测方面的研究。
-
-**最近补检：2026-11-27。** 收录145条论文记录：48篇期刊论文、89篇会议或研讨会论文、8篇预印本。
+事件驱动空间态势感知领域的精选研究论文集。
 
 ## 目录
 

@@ -1,10 +1,10 @@
 # Awesome Event-Based Vision for Space Situational Awareness
 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Papers 145](https://img.shields.io/badge/Papers-145-007ec6) ![Last search 2026-11-27](https://img.shields.io/badge/Last%20search-2026--11--27-16845b)
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-Research on event-based vision for space object perception, state estimation, observation payloads and benchmarking.
-
-**Latest search update: 2026-11-27.** 145 publication entries: 48 journal articles, 89 conference/workshop papers and 8 preprints.
+A curated list of research papers on event-based vision for space situational awareness (SSA).
 
 ## Contents
 
